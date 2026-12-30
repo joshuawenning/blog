@@ -93,23 +93,6 @@ title: Home
 <div class="grid mb-2">
   <section class="grid-col">
     <h3 class="text-h2">
-      <a class="ink" href="/projects">Projects{% include arrow.html %}</a>
-    </h3>
-    <p class="muted mb-1 text-h4 text-italic">Highlights of Recent Client Work</p>
-
-    <div class="d-flex case-group">
-      {% for project in site.data.projects limit:6 %}
-      <div class="case">
-        <img alt="{{ project.client }}" src="{{ project.img | relative_url }}">
-      </div>
-      {% endfor %}
-    </div>
-  </section>
-</div>
-
-<div class="grid mb-2">
-  <section class="grid-col">
-    <h3 class="text-h2">
       <a class="ink" href="/library">Photography{% include arrow.html %}</a>
     </h3>
     <p class="muted mb-1 text-h4 text-italic">Latest Clicks of the Everyday Sacred</p>
