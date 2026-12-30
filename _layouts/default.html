@@ -5,8 +5,15 @@ layout: compress
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>{{ site.title }} &middot; {{ page.title }}</title>
     <meta charset="utf-8">
+    {% if page.url == "/" %}
+      {% assign document_title = site.title %}
+    {% elsif page.title %}
+      {% assign document_title = page.title | append: " · " | append: site.title %}
+    {% else %}
+      {% assign document_title = site.title %}
+    {% endif %}
+    <title>{{ document_title }}</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="color-scheme" content="light dark">
     {% include favicon.html %}

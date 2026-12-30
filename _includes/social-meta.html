@@ -1,4 +1,4 @@
-{% assign social_title = site.title | append: " · " | append: page.title %}
+{% assign social_title = document_title | default: site.title %}
 {% assign social_description = page.description | default: site.description %}
 {% assign social_image = '/assets/images/preview.jpg' | absolute_url %}
 <meta name="description" content="{{ social_description }}">
