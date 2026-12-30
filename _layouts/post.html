@@ -3,7 +3,7 @@ layout: default
 ---
 
 <section class="post mb-2">
-  <h1 class="text-h2">{{ page.title }}</h1>
+  <h1 class="text-h2 text-pretty">{{ page.title }}</h1>
   <h2 class="text-h6 muted mb-1 text-normal text-tracked text-uppercase">{{ page.date | date: "%B %d, %Y" }} {% include status.html status=page.status inline=true %}</h2>
   <div class="post-body container-sm lh-copy">
     {{ content }}

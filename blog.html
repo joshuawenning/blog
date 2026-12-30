@@ -13,7 +13,7 @@ title: Blog
   </p>
   <ul class="list-reset">
     {% for post in site.posts %}
-    <li class="lh-solid mb-1 text-h4">
+    <li class="lh-solid mb-1 text-h4 text-pretty">
       <a class="text-bold" href="{{ post.url }}">{{ post.title }}</a>{% include status.html status=post.status %}<br>
       <time class="muted text-h6 text-tracked text-uppercase">{{ post.date | date: "%B %d, %Y" }}</time>
     </li>
