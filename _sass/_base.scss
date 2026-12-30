@@ -451,6 +451,17 @@ a {
   cursor: pointer;
   flex-basis: calc(100% / 3 - 1rem);
   margin: .5rem;
+
+  img {
+    filter: grayscale(1);
+    transition: filter .25s ease-in-out;
+  }
+}
+
+@media (hover: hover) {
+  .gallery-img:hover img {
+    filter: grayscale(0);
+  }
 }
 
 //
@@ -490,6 +501,7 @@ a {
 // Full-size image
 .lightbox-img {
   animation: fadeIn .125s;
+  filter: none;
   max-height: calc(90vh - 2.5rem);
   max-width: 90vw;
 }
