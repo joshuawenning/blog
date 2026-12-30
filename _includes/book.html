@@ -1,6 +1,6 @@
 <li class="exposed-link relative">
-  <a class="black text-bold text-plain" href="{{ book.url }}" rel="noopener noreferrer" target="_blank">
-    <div class="read-badge br-1 font-secondary grey text-h6 text-normal">
+  <a class="ink text-bold text-plain" href="{{ book.url }}" rel="noopener noreferrer" target="_blank">
+    <div class="read-badge br-1 font-secondary muted text-h6 text-normal">
       {% if book.read %}
       <span style="color: #afe1af;">&bull;</span> Read
       {% else %}
@@ -21,6 +21,6 @@
     </div>
 
     <h4 class="text-h4">{{ book.title }}</h4>
-    <h4 class="grey text-h5 text-normal">{{ book.author }}</h4>
+    <h4 class="muted text-h5 text-normal">{{ book.author }}</h4>
   </a>
 </li>

@@ -11,7 +11,7 @@ title: Home
 
     <div class="mb-1">
       <img alt="Profile" class="avatar avatar-small d-block mb-1" src="assets/images/profile.jpg">
-      <p class="grey lh-solid mb-1 text-h4 text-italic text-pretty">Brand Identity Designer</p>
+      <p class="muted lh-solid mb-1 text-h4 text-italic text-pretty">Brand Identity Designer</p>
       <p>
         I&rsquo;m a designer and developer passionate about uncovering what matters most to people and bringing it to life through clear strategy, thoughtful design, and reliable technology. I&nbsp;thrive at the intersection of research, experience design, and engineering. I run <a href="https://firstpulseco.com" rel="noopener noreferrer" target="_blank">First Pulse</a> full-time, partnering with artists, nonprofits, and mission-driven organizations. When not designing or building, I&rsquo;m most likely <a href="https://www.youtube.com/@soul_skater" rel="noopener noreferrer" target="_blank">skateboarding</a> or playing guitar.
       </p>
@@ -50,12 +50,12 @@ title: Home
 
   <section class="grid-col grid-col-6">
     <h2 class="lh-solid text-h2">Work</h2>
-    <p class="grey mb-1 text-h4 text-italic">Currently Building</p>
+    <p class="muted mb-1 text-h4 text-italic">Currently Building</p>
 
     <div class="exposed-link mb-1">
       <a href="https://c0mn.com/">
         <h3>c0mn</h3>
-        <p class="grey text-italic">Commonplace Rails App for Collecting and Sharing Ideas</p>
+        <p class="muted text-italic">Commonplace Rails App for Collecting and Sharing Ideas</p>
         <span class="exposed-link-url text-h6">
           c0mn.com
         </span>
@@ -65,7 +65,7 @@ title: Home
     <div class="exposed-link mb-2 md-mb-1">
       <a href="https://firstpulseco.com/">
         <h3>First Pulse</h3>
-        <p class="grey text-italic">Design Practice</p>
+        <p class="muted text-italic">Design Practice</p>
         <span class="exposed-link-url text-h6">
           firstpulseco.com
         </span>
@@ -74,15 +74,15 @@ title: Home
 
     <div>
       <h2 class="text-h2">
-        <a class="black" href="/blog">Blog{% include arrow.html %}</a>
+        <a class="ink" href="/blog">Blog{% include arrow.html %}</a>
       </h2>
-      <p class="grey mb-1 text-h4 text-italic text-pretty">Thoughts, Design Explorations, and Technical Write-Ups</p>
+      <p class="muted mb-1 text-h4 text-italic text-pretty">Thoughts, Design Explorations, and Technical Write-Ups</p>
 
       <ul class="list-reset">
         {% for post in site.posts limit:4 %}
         <li class="lh-solid mb-1 text-h4">
           <a class="text-bold" href="{{ post.url }}">{{ post.title }}</a>{% include status.html status=post.status %}<br>
-          <time class="grey text-h6 text-tracked text-uppercase">{{ post.date | date: "%B %d, %Y" }}</time>
+          <time class="muted text-h6 text-tracked text-uppercase">{{ post.date | date: "%B %d, %Y" }}</time>
         </li>
         {% endfor %}
       </ul>
@@ -93,9 +93,9 @@ title: Home
 <div class="grid mb-2">
   <section class="grid-col">
     <h3 class="text-h2">
-      <a class="black" href="/projects">Projects{% include arrow.html %}</a>
+      <a class="ink" href="/projects">Projects{% include arrow.html %}</a>
     </h3>
-    <p class="grey mb-1 text-h4 text-italic">Highlights of Recent Client Work</p>
+    <p class="muted mb-1 text-h4 text-italic">Highlights of Recent Client Work</p>
 
     <div class="d-flex case-group">
       {% for project in site.data.projects limit:6 %}
@@ -110,9 +110,9 @@ title: Home
 <div class="grid mb-2">
   <section class="grid-col">
     <h3 class="text-h2">
-      <a class="black" href="/library">Photography{% include arrow.html %}</a>
+      <a class="ink" href="/library">Photography{% include arrow.html %}</a>
     </h3>
-    <p class="grey mb-1 text-h4 text-italic">Latest Clicks of the Everyday Sacred</p>
+    <p class="muted mb-1 text-h4 text-italic">Latest Clicks of the Everyday Sacred</p>
 
     {% assign photos = site.static_files | where_exp: "file", "file.path contains '/assets/images/photos/'" | sort: "name" | reverse %}
 
@@ -139,9 +139,9 @@ title: Home
 <div class="grid mb-2">
   <section class="grid-col">
     <h3 class="text-h2">
-      <a class="black" href="/library">Library{% include arrow.html %}</a>
+      <a class="ink" href="/library">Library{% include arrow.html %}</a>
     </h3>
-    <p class="grey mb-1 text-h4 text-italic">Growing Collection of Inspiring Reads</p>
+    <p class="muted mb-1 text-h4 text-italic">Growing Collection of Inspiring Reads</p>
 
     <div>
       <ul class="book-collection list-reset d-flex">

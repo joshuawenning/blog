@@ -6,8 +6,8 @@
 body {
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
-  background-color: var(--grey-light);
-  color: var(--black);
+  background-color: var(--canvas);
+  color: var(--ink);
   font-family: var(--font-family-primary);
   line-height: 1.25;
 }
@@ -22,7 +22,7 @@ img {
 }
 
 hr {
-  background-color: var(--white);
+  background-color: var(--line);
   border: 0;
   height: .125rem;
   margin: 2rem auto;
@@ -30,7 +30,7 @@ hr {
 }
 
 blockquote {
-  border-left: .125rem solid var(--grey);
+  border-left: .125rem solid var(--muted);
   font-style: italic;
   padding-left: 1rem;
 }
@@ -38,7 +38,7 @@ blockquote {
 a {
   color: var(--ruby);
   text-decoration: underline;
-  text-decoration-color: var(--grey);
+  text-decoration-color: var(--muted);
   text-decoration-style: dotted;
   text-underline-offset: .25rem;
   transition: all .25s ease-in-out;
@@ -57,7 +57,7 @@ a {
     padding-inline-start: 1rem;
 
     &::marker {
-      color: var(--grey);
+      color: var(--muted);
     }
   }
 }
@@ -91,7 +91,7 @@ a {
 
 .masthead {
   align-items: baseline;
-  border-bottom: .125rem solid var(--white);
+  border-bottom: .125rem solid var(--line);
   flex-wrap: wrap;
   justify-content: space-between;
   padding: 1rem;
@@ -119,16 +119,16 @@ a {
 
 .nav-link {
   a {
-    color: var(--grey);
+    color: var(--muted);
 
     &:hover {
-      color: var(--black);
+      color: var(--ink);
     }
   }
 
   &.is-active {
     a {
-      color: var(--black);
+      color: var(--ink);
       font-weight: bold;
     }
   }
@@ -145,7 +145,7 @@ a {
 }
 
 .exposed-link-url {
-  color: var(--grey);
+  color: var(--muted);
   font-family: var(--font-family-secondary);
 }
 
@@ -173,7 +173,7 @@ a {
 }
 
 .social-link-icon {
-  fill: var(--grey);
+  fill: var(--muted);
   height: 1.25em;
   margin-right: .25rem;
   width: 1.25em;
@@ -243,7 +243,7 @@ a {
 }
 
 .footer {
-  border-top: .125rem solid var(--white);
+  border-top: .125rem solid var(--line);
   padding: 1rem;
 
   p {
@@ -317,8 +317,8 @@ a {
 .book-cta {
   align-items: center;
   background-color: #fff;
-  box-shadow: 0 .25rem .75rem rgba(40, 32, 30, .175);
-  color: #28201e;
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .175);
+  color: #000;
   display: inline-flex;
   gap: .375rem;
   left: 50%;
@@ -361,7 +361,7 @@ a {
 
 .read-badge {
   background-color: var(--badge-bg);
-  border: 1px solid var(--grey-light);
+  border: 1px solid var(--canvas);
   padding: .125rem .25rem;
   position: absolute;
   right: -.5rem;
@@ -390,8 +390,8 @@ a {
 }
 
 .status-key {
-  background-color: var(--white);
-  border: 1px solid var(--grey-light);
+  background-color: var(--paper);
+  border: 1px solid var(--canvas);
   padding: .25rem .5rem;
   width: fit-content;
 
@@ -427,7 +427,7 @@ a {
   width: 50%;
 
   img {
-    border: 1px solid var(--grey);
+    border: 1px solid var(--muted);
     width: 100%;
   }
 }
