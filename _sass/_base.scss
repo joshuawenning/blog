@@ -361,7 +361,7 @@ a {
 
 .read-badge {
   background-color: var(--badge-bg);
-  border: 1px solid var(--canvas);
+  border: 1px solid var(--line);
   padding: .125rem .25rem;
   position: absolute;
   right: -.5rem;
@@ -391,7 +391,7 @@ a {
 
 .status-key {
   background-color: var(--paper);
-  border: 1px solid var(--canvas);
+  border: 1px solid var(--line);
   padding: .25rem .5rem;
   width: fit-content;
 

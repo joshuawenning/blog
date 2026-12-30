@@ -1,17 +1,17 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --ink: #eee5df;
+    --ink: #fff;
     --muted: #b5aaa5;
     --canvas: #000;
     --paper: #000;
     --line: #222;
-    --ruby: #f1a29c;
+    --ruby: #fff;
     --badge-bg: rgba(0, 0, 0, .95);
 
     .highlight {
       background: #000;
-      color: #eee5df;
+      color: #fff;
 
       .c, .cm, .cp, .c1, .cs, .gh, .go, .gu, .bp, .w { color: #b5aaa5; }
       .err, .gr, .gt, .ne, .nf { color: #ff9e98; }
